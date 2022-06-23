@@ -1,6 +1,6 @@
 # Cómo ejecutar el proyecto?
 
-### # Para empezar, deberás tener instalado Node.js, podrás instalarlo haciendo click aquí: [Node.js](https://nodejs.org/es/)
+### Para empezar, deberás tener instalado Node.js, podrás instalarlo haciendo click aquí: [Node.js](https://nodejs.org/es/)
 
 <br></br>
 
